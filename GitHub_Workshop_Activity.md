@@ -20,11 +20,11 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 2.** Let's pretend that all foods exist a scale of soup -------> salad based on wetness. What is the last food on that scale that is still a soup but not yet a salad?
 
-*Answer:* Shephard's pie
+*Answer:* Shepard's pie
 
 **Question 3.** If you had to sing an entire song without looking up the lyrics, which would you choose?
 
-*Answer:*
+*Answer:* Twinkle Twinkle Little Star
 
 **Question 4.** Which fictional ecosystem would you study if you could? E.g., the sand dunes of Arrakis, the Misty Mountains of Middle Earth.
 
