@@ -16,7 +16,9 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 1.** Would you rather be a house fly or an earthworm for a day, and why?
 
+
 *Answer:* house fly, I mean you get to fly
+
 
 **Question 2.** Let's pretend that all foods exist a scale of soup -------> salad based on wetness. What is the last food on that scale that is still a soup but not yet a salad?
 
@@ -24,7 +26,9 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 3.** If you had to sing an entire song without looking up the lyrics, which would you choose?
 
-*Answer:* Happy birthday
+
+*Answer:* unwritten 
+
 
 **Question 4.** Which fictional ecosystem would you study if you could? E.g., the sand dunes of Arrakis, the Misty Mountains of Middle Earth.
 
@@ -32,7 +36,13 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 5.** What is your favorite place in Michigan?
 
+
+
+
+
+
 **Other resources** Black rocks Marquette
+
 
 -   [Happy git with R](https://happygitwithr.com/)
 -   [The basics of markdown syntax](https://rmarkdown.rstudio.com/authoring_basics.html)
